@@ -1,0 +1,85 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #708faa;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+#main {
+  height: 50vh;
+  width: 40vh;
+  border: 1px solid rgb(167, 31, 31);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  background-color: #060000cc;
+  border-radius: 8px;
+}
+
+#screen {
+  height: 3rem;
+  width: 16.5rem;
+  margin: 10px auto;
+  margin-bottom: 30px;
+  background-color: rgba(161, 230, 196, 0.64);
+  box-shadow: 1px 1px 3px black; 
+  border-radius: 5px;
+  padding: 0.5rem 1rem;
+  font-size: 1.5rem;
+  text-align: right;
+  overflow-x: auto;
+  user-select: none;
+}
+
+#buttons {
+  border: 1px solid red;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  padding: 10px;
+  width: max-content; 
+}
+
+.c-btn {
+  border: 1px solid cadetblue;
+  height: 40px;
+  width: 50px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  border-radius: 5px;
+  background-color: #e0e0e0;
+  transition: background-color 0.2s ease;
+}
+
+.c-btn:hover {
+  background-color: #b0c4de;
+}
+
+#buttons > div {
+  grid-column: span 4; 
+  display: flex;
+  justify-content: space-between;
+}
+
+.cl-btn, .r-btn {
+  border: 1px solid #888;
+  padding: 8px 20px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  border-radius: 5px;
+  background-color: #dcdcdc;
+  transition: background-color 0.2s ease;
+}
+
+.cl-btn:hover, .r-btn:hover {
+  background-color: #bbb;
+}
